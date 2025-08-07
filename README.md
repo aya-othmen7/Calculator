@@ -19,6 +19,6 @@ A charming, pastel-themed calculator built using **HTML**, **CSS**, and **JavaSc
 
 ## 🚀 Demo
 
-👉 [Live Demo]()
+👉 [Live Demo](https://calculator-topaz-one-30.vercel.app/)
 
 
